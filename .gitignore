@@ -2,3 +2,6 @@ bin/
 obj/
 *.user
 .vs/
+
+# ai-memory (marker local de captura)
+.ai-memory.toml
